@@ -12,8 +12,6 @@ Dépôt : `GSEVS-GalacticShrine-Apparence-Avalonia`
 
 Adaptateur Avalonia du moteur d’apparence GSEVS. Il applique les styles de fenêtre sans charger WinForms.
 
-**Statut :** En préparation pour le transfert GSEVS. Sources non publiées.
-
 **Crédit du projet :** ⋞Galactic-Shrine⋟.
 
 ## Documentation

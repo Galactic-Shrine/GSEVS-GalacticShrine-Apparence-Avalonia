@@ -12,8 +12,6 @@ Repository: `GSEVS-GalacticShrine-Apparence-Avalonia`
 
 Avalonia adapter for the GSEVS appearance engine. Provides styled window chrome without loading WinForms.
 
-**Status:** Pending GSEVS transfer. Source has not been published.
-
 **Project credit:** ⋞Galactic-Shrine⋟.
 
 ## Documentation
