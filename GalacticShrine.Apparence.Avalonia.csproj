@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <Description>Adaptateur Avalonia du moteur GalacticShrine.Apparence.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Avalonia" Version="12.2.0" />
+    <ProjectReference Include="../GalacticShrine.Apparence/GalacticShrine.Apparence.csproj" />
+    <ProjectReference Include="../GalacticShrine.Pack/GalacticShrine.Pack.csproj" />
+  </ItemGroup>
+</Project>
